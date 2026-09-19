@@ -91,7 +91,7 @@ export class AccessCodeService {
     const accessCode = await this.prisma.accessCode.findFirst({
       where: {
         albumId,
-        sessionToken: { not: null },
+        sessionToken,
       },
     });
 
